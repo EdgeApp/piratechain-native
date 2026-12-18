@@ -10,8 +10,8 @@
     "test": "jest"
   },
   "dependencies": {
-    "react": "18.2.0",
-    "react-native": "0.74.5",
+    "react": "19.3.0",
+    "react-native": "0.89.0",
     "react-native-pirate-wallet": "file:.."
   },
   "optionalDependencies": {
@@ -25,30 +25,41 @@
     "@babel/core": "7.29.6",
     "@babel/preset-env": "^7.20.0",
     "@babel/runtime": "^7.20.0",
-    "@react-native/babel-preset": "0.74.87",
-    "@react-native/eslint-config": "0.74.87",
-    "@react-native/metro-config": "0.74.87",
-    "@react-native/typescript-config": "0.74.87",
-    "@types/react": "^18.2.6",
-    "@types/react-test-renderer": "^18.0.0",
+    "@react-native-community/cli": "21.1.2",
+    "@react-native/babel-preset": "0.89.0",
+    "@react-native/community-cli-plugin": "0.89.0",
+    "@react-native/eslint-config": "0.89.0",
+    "@react-native/jest-preset": "0.89.0",
+    "@react-native/metro-config": "0.89.0",
+    "@react-native/typescript-config": "0.89.0",
+    "@types/react": "^19.2.0",
+    "@types/react-test-renderer": "^19.1.0",
     "babel-jest": "^29.6.3",
+    "deepmerge": "file:packages/deepmerge-safe",
     "eslint": "^8.19.0",
+    "glob": "file:packages/glob-compat",
     "image-size": "file:packages/metro-image-size-compat",
     "jest": "^29.6.3",
     "prettier": "2.8.8",
-    "react-test-renderer": "18.2.0",
-    "typescript": "5.0.4"
+    "react-test-renderer": "19.3.0",
+    "typescript": "6.0.3"
   },
   "overrides": {
-    "fast-xml-parser": "^5.7.0",
+    "@typescript-eslint/typescript-estree": {
+      "minimatch": "^11.0.10"
+    },
+    "deepmerge": "$deepmerge",
+    "fast-xml-parser": "^5.12.1",
+    "glob": "$glob",
     "image-size": "$image-size",
-    "joi": "^18.2.8",
+    "joi": "^18.3.1",
     "js-yaml": "4.3.2",
     "lodash": "^4.18.1",
-    "shell-quote": "^1.10.0",
-    "ws": "7.5.11"
+    "shell-quote": "^1.11.0",
+    "terser": "^5.51.3",
+    "ws": "7.5.14"
   },
   "engines": {
-    "node": ">=18"
+    "node": "^22.13.0 || ^24.3.0 || >=26.0.0"
   }
 }
