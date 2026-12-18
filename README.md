@@ -9,7 +9,7 @@ wallet with no React Native present.
 
 This package is a fork of `bindings/react-native-pirate-wallet` from
 [PirateNetwork/Pirate-Unified-Light-Wallet](https://github.com/PirateNetwork/Pirate-Unified-Light-Wallet)
-at tag **v1.2.6** (`dedf63381996c5770945d16a4afa63ec7e35a676`), MIT licensed.
+at tag **v1.3.2** (`adabd4c72faba1aaa8872075967203ac081f560b`), MIT licensed.
 `main` tracks that tree verbatim, one commit per upstream release, so the Edge
 changes are a clean diff against it.
 

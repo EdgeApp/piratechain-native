@@ -12,8 +12,8 @@ export const tmpPath = join(repoRoot, 'tmp')
 /** The upstream revision every target is built from. */
 export const pirateRepo =
   'https://github.com/PirateNetwork/Pirate-Unified-Light-Wallet.git'
-export const pirateTag = 'v1.2.6'
-export const pirateHash = 'dedf63381996c5770945d16a4afa63ec7e35a676'
+export const pirateTag = 'v1.3.2'
+export const pirateHash = 'adabd4c72faba1aaa8872075967203ac081f560b'
 
 /**
  * Bump this whenever the checkout or patch steps below change, or a cached

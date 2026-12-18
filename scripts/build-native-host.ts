@@ -38,6 +38,12 @@ async function main(): Promise<void> {
 
   // 1. The Pirate core, as a static library the addon links.
   await cached(`pirate.build.${triple}`, pirateCacheTag, async () => {
+    // SQLCipher links a vendored OpenSSL whose source the core does not ship:
+    // this fetches the release it pins and checks its SHA-256, and does
+    // nothing once that source is in place.
+    await runLoud('python3', ['scripts/prepare-openssl-source.py'], {
+      cwd: pirate
+    })
     console.log(`Building pirate-ffi-native for ${triple}...`)
     await runLoud(
       'cargo',
